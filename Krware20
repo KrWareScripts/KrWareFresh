@@ -1,0 +1,115 @@
+local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+local SaveManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/SaveManager.lua"))()
+local InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/InterfaceManager.lua"))()
+
+local Window = Fluent:CreateWindow({
+    Title = "KR Hub " .. Fluent.Version,
+    SubTitle = "by KrWare",
+    TabWidth = 160,
+    Size = UDim2.fromOffset(580, 460),
+    Acrylic = true,
+    Theme = "Dark",
+    MinimizeKey = Enum.KeyCode.LeftControl
+})
+
+local function safeRun(url)
+    pcall(function()
+        loadstring(game:HttpGet(url))()
+    end)
+end
+
+local Tabs = {
+    Main = Window:AddTab({ Title = "Main", Icon = "star" }),
+    Universal = Window:AddTab({ Title = "Universal", Icon = "star" }),
+    StealABrainrot = Window:AddTab({ Title = "Steal A Brainrot", Icon = "star" }),
+    GrowAGarden = Window:AddTab({ Title = "Grow a Garden", Icon = "leaf" }),
+    Jailbreak = Window:AddTab({ Title = "Jailbreak", Icon = "key" }),
+    NightsInTheForest = Window:AddTab({ Title = "99 Nights In the Forest", Icon = "moon" }),
+    StrongestBattleGrounds = Window:AddTab({ Title = "The Strongest Battlegrounds", Icon = "sword" }),
+    SouthBronx = Window:AddTab({ Title = "South Bronx", Icon = "star" }),
+    MurderMystery2 = Window:AddTab({ Title = "Murder Mystery 2", Icon = "sword" }),
+    TotalDramaIsland = Window:AddTab({ Title = "Total Drama Island", Icon = "star" }),
+    Bedwars = Window:AddTab({ Title = "Bedwars", Icon = "shield" }),
+    Arsenal = Window:AddTab({ Title = "Arsenal", Icon = "sword" }),
+    Piggy = Window:AddTab({ Title = "Piggy", Icon = "piggy-bank" }),
+    Brookhaven = Window:AddTab({ Title = "Brookhaven", Icon = "cloud-rain" }),
+    VolleyballLegends = Window:AddTab({ Title = "Volleyball Legends", Icon = "mail" }),
+    OneMillionJumpRope = Window:AddTab({ Title = "1 Million Jump Rope", Icon = "star" }),
+    WorkAtAPizzaPlace = Window:AddTab({ Title = "Work at a Pizza Place", Icon = "pizza" }),
+    DeadRails = Window:AddTab({ Title = "Dead Rails", Icon = "train" }),
+    Rivals = Window:AddTab({ Title = "Rivals", Icon = "star" }),
+    BloxFruits = Window:AddTab({ Title = "Blox Fruits", Icon = "sword" }),
+    FleeTheFacility = Window:AddTab({ Title = "Flee The Facility", Icon = "lock" }),
+    BuildABoat = Window:AddTab({ Title = "Build A Boat For Treasure", Icon = "anchor" }),
+    FlingThings = Window:AddTab({ Title = "Fling things and people", Icon = "hand" }),
+    ScarySpelling = Window:AddTab({ Title = "Scary Spelling", Icon = "star" }),
+    MurderParty = Window:AddTab({ Title = "Murder Party", Icon = "skull" }),
+    NaturalDisaster = Window:AddTab({ Title = "Natural Disaster Survival", Icon = "leaf" }),
+    TpsUltimateSoccer = Window:AddTab({ Title = "TPS Ultimate Soccer", Icon = "trophy" }),
+    MuscleLegends = Window:AddTab({ Title = "Muscle Legends", Icon = "book" }),
+    SlapBattles = Window:AddTab({ Title = "Slap Battles", Icon = "star" }),
+    BladeBall = Window:AddTab({ Title = "Blade Ball", Icon = "rocket" }),
+    BuildAPlane = Window:AddTab({ Title = "Build A Plane", Icon = "wifi" }),
+}
+
+Tabs.Main:AddButton({
+    Title = "Join Discord",
+    Callback = function()
+        local link = "https://discord.gg/SpjH5fB4"
+        if setclipboard then pcall(setclipboard, link) end
+        game:GetService("StarterGui"):SetCore("SendNotification", {
+            Title = "Discord",
+            Text = "Invite copied to clipboard!",
+            Duration = 5
+        })
+    end
+})
+
+Tabs.Universal:AddButton({ Title = "YAHRM Universal", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-YARHM-12403") end })
+Tabs.Universal:AddButton({ Title = "Solara Hub", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-Solara-Hub-415-Games-Keyless-Best-Scripthub-45360") end })
+Tabs.Universal:AddButton({ Title = "Neo Hub", Callback = function() safeRun("https://raw.githubusercontent.com/necode102/-loader-100/refs/heads/main/loader.lua") end })
+Tabs.Universal:AddButton({ Title = "Touch fling", Callback = function() safeRun("https://raw.githubusercontent.com/long191910/all-my-roblox-script/refs/heads/main/touchfling.lua") end })
+Tabs.Universal:AddButton({ Title = "FE R15/R6 Animations", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-Universal-FE-R15-Animation-Player-47905") end })
+
+Tabs.StealABrainrot:AddButton({ Title = "Devil Hub", Callback = function() safeRun("https://raw.githubusercontent.com/DynaFetchy/Scripts/refs/heads/main/Loader.lua") end })
+Tabs.StealABrainrot:AddButton({ Title = "Frost HUB", Callback = function() safeRun("https://pandadevelopment.net/virtual/file/0988845b2372c5ee") end })
+Tabs.StealABrainrot:AddButton({ Title = "Palm Hub", Callback = function() safeRun("https://raw.githubusercontent.com/znF7/PalmExploits/refs/heads/exploit/PALMstealAbrainrotV1.lua") end })
+Tabs.StealABrainrot:AddButton({ Title = "Chile Hub", Callback = function() safeRun("https://raw.githubusercontent.com/tienkhanh1/spicy/main/Chilli.lua") end })
+
+Tabs.GrowAGarden:AddButton({ Title = "Auto Farm Grow a Garden", Callback = function() safeRun("https://rawscripts.net/raw/Grow-a-Garden-KEYLESS-Grow-a-garden-INFINITE-MONEY-DUPE-auto-farm-script-41396") end })
+Tabs.GrowAGarden:AddButton({ Title = "Infinity Hub", Callback = function() safeRun("https://gitlab.com/Lmy77/menu/-/raw/main/infinityx") end })
+Tabs.GrowAGarden:AddButton({ Title = "Skibidi Hub (Keyless)", Callback = function() safeRun("https://raw.githubusercontent.com/Skibidiking123/Fisch1/refs/heads/main/FischMain") end })
+
+Tabs.Jailbreak:AddButton({ Title = "Jailbreak Script", Callback = function() safeRun('https://raw.githubusercontent.com/BlitzIsKing/UniversalFarm/main/Loader/Regular') end })
+Tabs.Jailbreak:AddButton({ Title = "Sensation Hub", Callback = function() safeRun("https://rawscripts.net/raw/Jailbreak-Sensation-V2-11619") end })
+
+Tabs.NightsInTheForest:AddButton({ Title = "Auto Farm", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-99-Nights-In-The-Forest-Auto-Farm-48518") end })
+Tabs.NightsInTheForest:AddButton({ Title = "FE R15 Animations", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-Universal-FE-R15-Animation-Player-47905") end })
+
+Tabs.StrongestBattleGrounds:AddButton({ Title = "KadeHub", Callback = function() safeRun("https://scriptblox.com/script/The-Strongest-Battlegrounds-KadeHub-16735") end })
+Tabs.SouthBronx:AddButton({ Title = "South Bronx Script", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-South-Bronx-OP-48529") end })
+Tabs.MurderMystery2:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.TotalDramaIsland:AddButton({ Title = "Jann Hub", Callback = function() safeRun("https://github.com/rluac/JannHub") end })
+Tabs.Bedwars:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.Arsenal:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.Piggy:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.Brookhaven:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+
+Tabs.VolleyballLegends:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.OneMillionJumpRope:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.WorkAtAPizzaPlace:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.DeadRails:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.Rivals:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.BloxFruits:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.FleeTheFacility:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.BuildABoat:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.FlingThings:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.ScarySpelling:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.MurderParty:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.NaturalDisaster:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+Tabs.TpsUltimateSoccer:AddButton({ Title = "RedzHub", Callback = function() safeRun("https://github.com/RedzHub-Roblox-Script-Hub/redzhub-script") end })
+
+Tabs.MuscleLegends:AddButton({ Title = "Muscle Legends Hub", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-Muscle-Legends-OP-48528") end })
+Tabs.SlapBattles:AddButton({ Title = "Slap Battles Hub", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-Slap-Battles-OP-48528") end })
+Tabs.BladeBall:AddButton({ Title = "Blade Ball Hub", Callback = function() safeRun("https://rawscripts.net/raw/Universal-Script-Argon-Hub-X-Blade-Ball-OP-48528") end })
+Tabs.BuildAPlane:AddButton({ Title = "Build A Plane Hub", Callback = function() safeRun("https://rawscripts.net/raw/UPD-Build-A-Plane-ARBIX-HUB-DUPE-MONEY-AUTO-FARM-GOD-MODE-48319") end })
